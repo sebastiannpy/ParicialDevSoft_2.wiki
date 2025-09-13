@@ -10,9 +10,9 @@
    El sistema debe implementar **encriptación de datos y autenticación segura** para proteger los datos de los usuarios.  
 
 4. **Interoperabilidad**:  
-   El sistema debe **integrarse con los sistemas de la administración pública existentes**
+   El sistema debe **integrarse con los sistemas de la administración pública existentes**.
 
-5. **Escalabilidad a un futuro** 
+5. **Escalabilidad a un futuro**: 
    El sistema debe estar diseñado de una forma que pueda **incluir nuevos servicios** en versiones futuras.  
 
 6. **Usabilidad**:  
